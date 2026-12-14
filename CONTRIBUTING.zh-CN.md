@@ -45,7 +45,7 @@ CI 自动检查源仓库星数及支持的条目格式；星数是唯一量化�
 
 ## 维护者部署说明
 
-工作流使用 `pull_request_target`，权限仅 `contents: read`，只执行 PR **base** 提交中的可信检查器，通过 GitHub API 把 PR README 当作数据读取。不 checkout 或执行 PR head 代码，不安装其依赖，不新增自定义 secrets。工作流与检查器修改必须人工审查，不能在此工作流执行候选检查器。首次需先进入默认分支才保护后续 PR，首次引入的 PR 依靠本地测试审查。
+工作流由 `pull_request` 触发，权限仅为 `contents: read`。它检出 PR **base** 的指定提交，不持久化凭据，以 Python 隔离模式运行该提交的检查器。工作流通过 GitHub API 仅读取 PR head 的 README 作为数据，不使用自定义密钥。由于 PR 可以修改工作流本身，合并前必须人工审查工作流和检查器的变更。此检查不得执行 PR head 的代码或安装其依赖。
 
 Action 失败本身**不等于禁止合并**。分支保护须将 **Source eligibility (25 stars, 30 days, 90 days)** 设为必需检查，管理员同样受约束。迁移名称时，先保留旧必需检查，待新检查在线通过后再替换对应名称，并保留其他设置。跨 fork 事件需另行线上验证。工作流不会自动批准或合并。
 
