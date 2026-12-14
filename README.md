@@ -96,6 +96,8 @@ The skill checks the live list, verifies serious candidates against their origin
 
 - **[Snug](https://github.com/zephyr4123/snug)** — An MIT-licensed macOS 14+ companion for UU Remote that adds a phone-sized portrait display, fitted windows, larger text, and touch gestures; requires Accessibility permission and relies on private macOS APIs.
 
+- **[MailX](https://github.com/GuqierMcl/MailX)** — A lightweight, local-first, AI-native email client for Windows, macOS, and Linux built with Rust, Tauri 2, and React, with a built-in local MCP server disabled by default.
+
 ## Scope
 
 - Include useful public projects, tools, applications, libraries, datasets, and resources with clear long-term value.
