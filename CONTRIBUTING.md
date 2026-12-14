@@ -45,7 +45,7 @@ The required check currently retains its legacy display name, **Source eligibili
 
 ## Maintainer deployment notes
 
-The workflow deliberately uses `pull_request_target` with only `contents: read`, runs the checker from the pinned PR **base** commit, and fetches the PR's READMEs as data through the GitHub API. It never checks out or executes head code, installs head dependencies, or uses custom secrets. Keep this trust boundary intact. Changes to the workflow/checker require human review; do not run proposed checker code in this workflow. The workflow must first land on the default branch before it can protect later PRs; the bootstrap PR needs local test review.
+The workflow uses `pull_request` with only `contents: read`. It checks out the exact PR **base** commit without persisting credentials and runs its checker in isolated Python mode. It reads the head READMEs as data through the GitHub API and uses no custom secrets. Because a PR can change the workflow itself, manually review workflow and checker changes before merging. Never execute code or install dependencies from the PR head in this check.
 
 A failing Action does **not** itself prevent merging. Keep **Source eligibility (25 stars, 30 days, 90 days)** required in branch protection, including for administrators. When renaming checks, retain the old required check until the new check has run successfully, then replace only that required context while preserving all other settings. Fork event behavior needs separate hosted verification. No automatic approval or merge is performed by this workflow.
 
