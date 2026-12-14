@@ -96,6 +96,8 @@
 
 - **[Snug](https://github.com/zephyr4123/snug)** — 采用 MIT 许可证的 macOS 14+ UU远程伴侣，提供手机专属竖屏、窗口自适应铺满、字号放大与触控手势；需要辅助功能权限，并依赖 macOS 未公开接口。
 
+- **[MailX](https://github.com/GuqierMcl/MailX)** — 基于 Rust、Tauri 2 和 React 构建的轻量级、本地优先的 AI 原生邮件客户端，支持 Windows、macOS 和 Linux，内置本地 MCP 服务，默认关闭。
+
 ## 收录范围
 
 - 收录具有明确长期价值的公开项目、工具、应用、代码库、数据集与资源。
