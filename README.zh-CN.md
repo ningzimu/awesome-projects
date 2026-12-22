@@ -82,6 +82,8 @@
 
 - **[Magpie](https://github.com/yetone/magpie)** — 采用 MIT 许可证的 AI 编程助手模型与服务管理应用，通过本地网关提供协议转换和故障切换。
 
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** — 采用 MIT 许可证的 macOS 和 Windows AI 工作台，由 Commander 协调专业助手和本地编程智能体，在保留上下文的项目中分工并定时执行任务，托管模型的使用条件由供应方决定。
+
 ## 开发者工具
 
 - **[software-mansion/argent](https://github.com/software-mansion/argent)** — 采用 Apache-2.0 许可证的工具包，让 AI 编程智能体通过 MCP 和 CLI 操作、调试及分析 iOS、Android、TV 和 Electron/Chromium 应用。

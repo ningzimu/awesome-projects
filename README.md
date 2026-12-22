@@ -82,6 +82,8 @@ The skill checks the live list, verifies serious candidates against their origin
 
 - **[Magpie](https://github.com/yetone/magpie)** — An MIT-licensed app for managing models and providers across AI coding agents, with a local gateway for protocol translation and failover.
 
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** — An MIT-licensed AI desktop workspace for macOS and Windows where a Commander coordinates specialist and local coding agents across persistent projects and scheduled work, with hosted model terms set by each provider.
+
 ## Developer Tools
 
 - **[software-mansion/argent](https://github.com/software-mansion/argent)** — An Apache-2.0-licensed toolkit that lets AI coding agents interact with, debug, and profile iOS, Android, TV, and Electron/Chromium apps through MCP and a CLI.
